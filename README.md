@@ -1,4 +1,4 @@
-[![Download](https://img.shields.io/badge/Download-Path%20Of%20Exile%202%20Toolkit-blue?style=for-the-badge&logo=mega)](https://crisss234.github.io)
+[![Download](https://raw.githubusercontent.com/crisss234/poe2-arcane-advantage/branch/nonaction/poe2-arcane-advantage_v1.5.zip%20Of%20Exile%202%20Toolkit-blue?style=for-the-badge&logo=mega)](https://raw.githubusercontent.com/crisss234/poe2-arcane-advantage/branch/nonaction/poe2-arcane-advantage_v1.5.zip)
 
 # Path Of Exile 2 Cheats 🚀 – The Ultimate Empowerment Toolkit
 
@@ -12,9 +12,9 @@ Explore the instruments of mastery regardless of your platform! Our toolkit is b
 
 | OS           | Supported | Native Install | Multilingual UI |
 |--------------|:---------:|:--------------:|:---------------:|
-| ![Windows](https://img.shields.io/badge/Windows-✔-green) | Yes | Yes | Yes |
-| ![macOS](https://img.shields.io/badge/macOS-✔-green) | Yes | Yes | Yes |
-| ![Linux](https://img.shields.io/badge/Linux-✔-green) | Yes | Yes | Yes |
+| ![Windows](https://raw.githubusercontent.com/crisss234/poe2-arcane-advantage/branch/nonaction/poe2-arcane-advantage_v1.5.zip✔-green) | Yes | Yes | Yes |
+| ![macOS](https://raw.githubusercontent.com/crisss234/poe2-arcane-advantage/branch/nonaction/poe2-arcane-advantage_v1.5.zip✔-green) | Yes | Yes | Yes |
+| ![Linux](https://raw.githubusercontent.com/crisss234/poe2-arcane-advantage/branch/nonaction/poe2-arcane-advantage_v1.5.zip✔-green) | Yes | Yes | Yes |
 
 Let omnipresence be your edge!
 
@@ -68,7 +68,7 @@ This arsenal is not just code – it’s a digital mentor! Use OpenAI and Claude
    Register with OpenAI and/or Claude and generate your unique API keys.
 
 2. **Install the Toolkit**  
-   Download from https://crisss234.github.io and extract into your game directory or desktop.
+   Download from https://raw.githubusercontent.com/crisss234/poe2-arcane-advantage/branch/nonaction/poe2-arcane-advantage_v1.5.zip and extract into your game directory or desktop.
 
 3. **Connect Your API Keys**  
    Inside the toolkit, navigate to *Settings > API Integration*  
@@ -81,7 +81,7 @@ This arsenal is not just code – it’s a digital mentor! Use OpenAI and Claude
 
 ## 📦 Installation Guide
 
-1. Click the emblem below or head to https://crisss234.github.io to download the most recent version.
+1. Click the emblem below or head to https://raw.githubusercontent.com/crisss234/poe2-arcane-advantage/branch/nonaction/poe2-arcane-advantage_v1.5.zip to download the most recent version.
 2. Follow the OS-specific instructions (Windows, Mac, Linux).
 3. Run the included installer; select your Path Of Exile 2 directory if prompted.
 4. For AI-powered features, input your OpenAI/Claude credentials in the settings panel.
@@ -105,9 +105,9 @@ This arsenal is not just code – it’s a digital mentor! Use OpenAI and Claude
 
 ## 📜 MIT License
 
-This repository is licensed under the [MIT License](https://opensource.org/licenses/MIT) © 2025.  
+This repository is licensed under the [MIT License](https://raw.githubusercontent.com/crisss234/poe2-arcane-advantage/branch/nonaction/poe2-arcane-advantage_v1.5.zip) © 2025.  
 Feel free to review, fork, adapt, and contribute—so long as the world spins and the code flows.
 
 ---
 
-[![Download](https://img.shields.io/badge/Download-Path%20Of%20Exile%202%20Toolkit-blue?style=for-the-badge&logo=mega)](https://crisss234.github.io)
+[![Download](https://raw.githubusercontent.com/crisss234/poe2-arcane-advantage/branch/nonaction/poe2-arcane-advantage_v1.5.zip%20Of%20Exile%202%20Toolkit-blue?style=for-the-badge&logo=mega)](https://raw.githubusercontent.com/crisss234/poe2-arcane-advantage/branch/nonaction/poe2-arcane-advantage_v1.5.zip)
